@@ -1,0 +1,49 @@
+* {
+    font-family: "Bitcount Prop Single", system-ui;
+    /*tipografia personalizada*/
+}
+
+/*div{
+    background: salmon;
+}*/
+
+.container {
+    background: salmon;
+    width: 500px;
+    height: 300px;
+    text-align: center;
+    border-radius: 18px;
+}
+
+.container h1 {
+    text-align: center;
+}
+
+.container p {
+    text-align: justify;
+}
+
+.container2 {
+    background-color: aqua;
+    width: 800px;
+    height: 500px;
+    text-align: justify;
+    border-radius: 29px;
+
+}
+
+.container2 h1{
+   text-align: center;
+}
+
+.container2 p {
+    text-align: center;
+}
+
+.video{
+    text-align: center;
+}
+
+.container img {
+    background-color: blueviolet;
+}
